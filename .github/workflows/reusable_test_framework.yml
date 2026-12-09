@@ -321,6 +321,7 @@ jobs:
           echo "M_RAND=$MRAND" >> $GITHUB_ENV
 
       - name: Display disks infos and size of directories
+        continue-on-error: true
         shell: bash
         run: |
           df -h
@@ -377,6 +378,7 @@ jobs:
           retention-days: 7
 
       - name: Display disks infos and size of directories
+        continue-on-error: true
         shell: bash
         run: |
           df -h
@@ -458,6 +460,7 @@ jobs:
 
       - name: Display disks infos and size of directories
         if: always()
+        continue-on-error: true
         shell: bash
         run: |
           df -h
